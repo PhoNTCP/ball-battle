@@ -1,0 +1,24 @@
+Anime Energy Fighter Ball sprites
+
+Files:
+- anime-energy-fighter-ball.svg
+- anime-energy-fighter-ball-awakened.svg
+- anime-energy-aura-yellow.svg
+- anime-energy-aura-blue.svg
+
+Created for this project as original game placeholder art.
+Inspired by broad shonen/anime martial-arts visual language: spiky hair,
+orange-blue fighter outfit, yellow energy aura before transformation,
+blue-white awakened aura, and burst effects.
+
+These files do not include official Dragon Ball artwork, logos, audio, names,
+or extracted community fan sprites.
+
+External asset search notes:
+- OpenGameArt "Base Male Fighter" by rubengc is listed as CC0, but the page
+  comments include IP-similarity concerns, so it was not imported.
+- itch.io "2D Fighter 3" by Asset Bakery is a free DBZ-like fighter pack, but
+  the page does not show a clear reusable license in the crawled metadata, so
+  it was not imported.
+- itch.io "Godinez Fighter" by siwoku lists CC0 and was considered, but it is
+  less visually aligned with this ball fighter use case than a custom sprite.
